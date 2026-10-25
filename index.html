@@ -272,7 +272,7 @@
       </div>
     </main>
 
-    <footer id="footer" class="footer">
+    <footer id="footer" class="footer" hidden>
       <p id="footer-content">
         <a
           href="https://github.com/AgileAndDevOpsToolkit/tool-dashboard"
@@ -498,6 +498,7 @@
         ". Vérifiez que le fichier existe, que sa structure est valide et que la page est servie par un serveur web."
       );
       categoriesContainer.replaceChildren(errorMessage);
+      footer.hidden = false;
     }
 
     async function loadLinks() {
