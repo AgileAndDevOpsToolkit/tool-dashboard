@@ -1,6 +1,6 @@
 # Prompts initiaux
 
-Premier promt, avec ChatGPT 5.6 sol le 2027-07-30
+Premier promt, avec ChatGPT 5.6 sol le 2026-07-30
 
 ```
 Je veux développer une nouvelle application en html/CSS/JS qui me permettrait d'afficher des sortes de tuiles avec une tuile = un lien vers une appli gadget de ma collection d'applis (mots mêlés, roue des prénoms, BingoDemo etc). Pour le visuel je te donne un screenshot d'une application qu'on a développé il y a quelques mois : le site prompt-collection dont la page html est disponible ici : https://github.com/AgileAndDevOpsToolkit/prompt-collection/blob/main/index.html 
