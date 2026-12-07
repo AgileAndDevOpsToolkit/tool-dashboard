@@ -65,6 +65,14 @@
         "description": "Un catalogue d'actions de rétrospectives typiques, pour vous inspirer après avoir identifié des problèmes en rétrospective.",
         "icone": "🎬",
         "nouvelOnglet": false
+      },
+      {
+        "lien": "https://advent-retro.agiletoolkit.fr/",
+        "titre": "Rétro de l'avent",
+        "description": "Un site web pour animer une rétro sur le thème du calendrier de l'avent.",
+        "image": "images/advent-retro.png",
+        "icone": "🎄",
+        "nouvelOnglet": false
       }
     ]
   },
