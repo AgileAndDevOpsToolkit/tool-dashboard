@@ -93,7 +93,7 @@
         "nouvelOnglet": false
       },
       {
-        "lien": "https://agileanddevopstoolkit.github.io/PriorBoard/",
+        "lien": "https://priorboard.agiletoolkit.fr",
         "titre": "PriorBoard",
         "description": "Un gadget pour vous aider à prioriser une liste d'items en s'appuyant sur des battles et un classement ELO. Utile notamment pour prioriser des backlogs (Vision Produit)",
         "image": "images/priorboard.png",
